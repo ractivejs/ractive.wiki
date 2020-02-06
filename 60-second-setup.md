@@ -1,1 +1,1 @@
--This page has been moved to [ractivejs.org](http://www.ractivejs.org/60-second-setup).
+-This page has been moved to [ractive.js.org](https://ractive.js.org/).
